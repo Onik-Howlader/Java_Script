@@ -1,0 +1,12 @@
+const friends = ['onik', 'raju', 'liza', 'sorna', 'sumaiya', 'oishe'];
+console.log(friends)
+friends.shift()
+console.log(friends)
+friends.unshift('anik')
+friends.unshift('kia')
+console.log(friends)
+friends.shift()
+friends.shift()
+console.log(friends)
+friends.unshift('onik')
+console.log(friends)
